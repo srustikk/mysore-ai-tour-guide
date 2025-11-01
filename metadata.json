@@ -1,0 +1,7 @@
+{
+  "name": "Mysuru AI Tour Guide",
+  "description": "An AI-powered tour guide to help you explore the beautiful city of Mysuru. Get information on popular places, food, hotels, and more, with text and voice chat capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
